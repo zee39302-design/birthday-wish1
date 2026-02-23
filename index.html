@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Khathija</title>
+    <style>
+        body {
+            background-color: #ffc0cb;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .heart-button {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+        .heart-button:before {
+            content: '❤️';
+            font-size: 50px;
+        }
+        #message {
+            display: none;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        #message img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+    <script>
+        function showMessage() {
+            document.getElementById('message').style.display = 'block';
+        }
+    </script>
+</head>
+<body>
+    <div class="heart-button" onclick="showMessage()"></div>
+    <div id="message">
+        <h1>Happy Birthday Khathija!</h1>
+        <img src="your-photo.jpg" alt="Khathija's Photo">
+        <p>Zeeshan loves you so much!</p>
+        <p>I love you</p>
+    </div>
+</body>
+</html>
